@@ -1,0 +1,28 @@
+local M = {
+  bg = "#262b33",
+  bg_dark = "#1e2128",
+  bg_light = "#2e3440",
+  bg_visual = "#5b5184",
+  fg = "#c3d3de",
+  fg_bright = "#d5e5f1",
+  comment = "#6b6589",
+  line_nr = "#4b5263",
+  nontext = "#3b4252",
+  red = "#cf7b98",
+  bright_red = "#de90ab",
+  green = "#90a94b",
+  bright_green = "#bcdd61",
+  teal = "#6ebfc0",
+  bright_teal = "#87e9ea",
+  blue = "#576ea6",
+  bright_blue = "#8c9fcd",
+  magenta = "#bc4f68",
+  bright_magenta = "#e16c87",
+  cyan = "#75a7d2",
+  bright_cyan = "#b7c9ef",
+  purple = "#a874ce",
+  black = "#3b3750",
+  none = "NONE",
+}
+
+return M
